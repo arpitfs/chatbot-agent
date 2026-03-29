@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual environment
+chatbot-env/
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Environment files
+.env
+config.yaml
+
+# Logs / temp
+*.log
+*.tmp
